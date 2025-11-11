@@ -1,0 +1,9 @@
+MCP/AgenticRAG/.env
+MCP/AgenticRAG/__pycache__/
+MCP/AIJobseeker/__pycache__/
+MCP/AgenticRAG/hf_cache/
+MCP/AIJobseeker/hf_cache/
+MCP/AIJobseeker/.env
+MCP/AIJobseeker/.DS_Store
+.DS_Store
+MCP/.DS_Store
